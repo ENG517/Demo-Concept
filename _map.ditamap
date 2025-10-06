@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map id="basic_map">
+  <title>Concept Topic Demos</title>
+  <topicref href="c_moodle_learning_analytics.dita" navtitle="Moodle's Learning Analytics"/>
+  <topicref href="c_student_pin.dita" navtitle="NCSU - Student Personal Identification Number"/>
+  <topicref href="c_thunderbird_security_arch.dita" navtitle="Thunderbird's Security architecture"/>
+</map>
